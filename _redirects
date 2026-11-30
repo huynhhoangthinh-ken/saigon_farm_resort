@@ -1,3 +1,6 @@
+/app /ung-dung/ 301
+/app/ /ung-dung/ 301
+/app/* /ung-dung/:splat 301
 /short /gioithieu 301
 /short.html /gioithieu 301
 /short/ /gioithieu 301
