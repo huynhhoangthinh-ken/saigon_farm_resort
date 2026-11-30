@@ -76,6 +76,9 @@ for folder in folders:
         shutil.copytree(folder, os.path.join(dist, folder))
 "
 
+echo "🖼️  Nén ảnh lớn trong dist-site..."
+python3 scripts/optimize_images.py dist-site || echo "⚠️  Bỏ qua nén ảnh (cần: pip3 install Pillow)"
+
 echo "⛅ [4/4] Đang bắn trực tiếp lên Cloudflare Pages ($PROJECT_NAME)..."
 # wrangler sẽ tự so khớp mã băm và chỉ upload những file có thay đổi
 npx -y wrangler pages deploy dist-site --project-name="$PROJECT_NAME" --branch=main --commit-dirty=true
