@@ -27,6 +27,21 @@
   Expires: 0
 
 /assets/*
+  ! Cache-Control
+  ! Pragma
+  ! Expires
+  Cache-Control: public, max-age=0, must-revalidate
+
+/ung-dung/_expo/*
+  ! Cache-Control
+  ! Pragma
+  ! Expires
+  Cache-Control: public, max-age=31536000, immutable
+
+/ung-dung/assets/*
+  ! Cache-Control
+  ! Pragma
+  ! Expires
   Cache-Control: public, max-age=31536000, immutable
 
 /css/*

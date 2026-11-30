@@ -58,7 +58,7 @@ for f in os.listdir('.'):
 folders = [
     'assets', 'css', 'js', 'data', 'bai-viet', 'listing', 'giohang', 'short',
     'introduction', 'gioithieu', 'gioi-thieu', 'investment', 'investor', 'dien-an',
-    'dien-san', 'biet-phu-dien-trang', 'cam-on', 'story', 'article', 'animation'
+    'dien-san', 'biet-phu-dien-trang', 'cam-on', 'story', 'article', 'animation', 'ung-dung'
 ]
 
 # Include all 34 individual unit folders
@@ -75,6 +75,9 @@ for folder in folders:
     if os.path.exists(folder):
         shutil.copytree(folder, os.path.join(dist, folder))
 "
+
+echo "🖼️  Nén ảnh lớn trong dist-site..."
+python3 scripts/optimize_images.py dist-site || echo "⚠️  Bỏ qua nén ảnh (cần: pip3 install Pillow)"
 
 echo "⛅ [4/4] Đang bắn trực tiếp lên Cloudflare Pages ($PROJECT_NAME)..."
 # wrangler sẽ tự so khớp mã băm và chỉ upload những file có thay đổi

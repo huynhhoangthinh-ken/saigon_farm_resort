@@ -1,3 +1,6 @@
+/app /ung-dung/ 301
+/app/ /ung-dung/ 301
+/app/* /ung-dung/:splat 301
 /short /gioithieu 301
 /short.html /gioithieu 301
 /short/ /gioithieu 301
@@ -413,3 +416,4 @@ https://www.saigonfarmresort.com/* https://saigonfarmresort.com/:splat 301
 /listing/B24 /b24 301
 /giong/b24 /b24 301
 /giong/B24 /b24 301
+
